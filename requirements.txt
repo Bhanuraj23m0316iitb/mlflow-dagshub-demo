@@ -1,0 +1,7 @@
+dagshub
+numpy
+pandas
+scikit-learn
+mlflow
+matplotlib
+seaborn
